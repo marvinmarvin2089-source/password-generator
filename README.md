@@ -50,4 +50,16 @@ Este projeto foi desenvolvido com o objetivo de praticar conceitos importantes d
 1. Clone o repositório
 
 ```bash
-git clone https://github.com/seu-usuario/gerador-de-senhas.git
+git clone https://github.com/marvinmarvin2089-source/password-generator
+
+## 🔗 Projeto online
+
+ 
+
+
+## 👨‍💻 Autor
+
+Marcus Vinícius Pereira da Silva
+
+Em processo de transição para a área de desenvolvimento front-end, construindo projetos práticos para consolidar conhecimentos em HTML, CSS e JavaScript.
+
