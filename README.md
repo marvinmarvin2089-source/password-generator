@@ -49,9 +49,12 @@ Este projeto foi desenvolvido com o objetivo de praticar conceitos importantes d
 
 1. Clone o repositório
 
-```bash
 git clone https://github.com/marvinmarvin2089-source/password-generator
 
 ## 🔗 Projeto online
 
   https://marvinmarvin2089-source.github.io/password-generator/
+
+👨‍💻 Autor
+
+Desenvolvido por Marcus Vinícius 🚀
