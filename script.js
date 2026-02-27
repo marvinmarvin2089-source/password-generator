@@ -38,7 +38,27 @@ password += characters[randomIndex]
 
 }
 
-passwordField.value = password
+typePassword(password)
+
+function typePassword(password){
+
+passwordField.value = ""
+
+let index = 0
+
+const typing = setInterval(()=>{
+
+passwordField.value += password[index]
+
+index++
+
+if(index === password.length){
+clearInterval(typing)
+}
+
+},30)
+
+}
 
 checkStrength(password)
 
@@ -118,4 +138,18 @@ toggleBtn.innerText = "👁️"
 
 document.querySelectorAll("input").forEach(input => {
 input.addEventListener("change", generatePassword)
+})
+
+const themeToggle = document.getElementById("theme-toggle")
+
+themeToggle.addEventListener("click", () => {
+
+document.body.classList.toggle("dark")
+
+if(document.body.classList.contains("dark")){
+themeToggle.innerText = "☀️"
+}else{
+themeToggle.innerText = "🌙"
+}
+
 })
